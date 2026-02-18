@@ -1,0 +1,23 @@
+/* Write your CSS code here */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: auto;
+  align-self: center;
+}
+
+.home-img {
+  height: 300px;
+  width: 300px;
+  display: block;
+}
+
+.main-title {
+  font-family: Roboto;
+  font-size: 40px;
+  color: #551e53;
+  font-weight: bold;
+}

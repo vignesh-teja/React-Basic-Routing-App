@@ -1,0 +1,76 @@
+/* Write your CSS code here */
+.nav-contents {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+.left-contents {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.logo-img {
+  height: 40px;
+  width: 40px;
+  margin-right: 10px;
+}
+
+.title {
+  font-family: Roboto;
+  font-size: 27px;
+  color: #6d396b;
+  font-weight: bold;
+}
+
+.link-elements-ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-link {
+  font-family: Roboto;
+  font-size: 23px;
+  color: #555555;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+@media (width:375px) {
+  .nav-contents{
+    margin-left: 5px;
+    margin-right: 15px;
+  }
+  .logo-img{
+    height: 35px;
+    width: 35px;
+  }
+  .nav-link{
+    font-size: 20px;
+  }
+}
+
+@media (width:320px) {
+  .nav-contents{
+    margin-left: 5px;
+    margin-right: 15px;
+  }
+  .nav-link{
+    font-size: 16px;
+    font-weight: bold;
+  }
+  .logo-img{
+    height: 30px;
+    width: 30px;
+  }
+  .title{
+    font-size: 23px;
+  }
+}

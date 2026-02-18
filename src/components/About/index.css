@@ -1,0 +1,30 @@
+/* Write your CSS code here */
+.about-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-img {
+  height: 300px;
+  width: 300px;
+}
+
+.main-title {
+  font-family: Roboto;
+  font-size: 40px;
+  color: #551e53;
+  font-weight: bold;
+  margin-bottom: 0px;
+}
+
+.desc {
+  font-family: Roboto;
+  font-size: 27px;
+  color: #555555;
+  font-weight: bold;
+}
